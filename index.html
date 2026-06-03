@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Civil Master Agent is an autonomous, deterministic AI engine for structural civil engineering design validation, ACI/Eurocode compliance checks, and seamless BIM synchronization.">
+  <meta name="keywords" content="Civil Master Agent, Civil BIM Craft, structural design automation, BIM automation, Revit Dynamo integration, ACI 318, Eurocode, civil engineering software">
+  <meta name="author" content="Hayder Leith Aziz">
+  <title>Civil Master Agent — Autonomous Structural Design & BIM Validation Engine</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏢</text></svg>">
+</head>
+<body>
+
+  <!-- Glowing Background Lights -->
+  <div class="bg-glow-container" aria-hidden="true">
+    <div class="bg-glow-one"></div>
+    <div class="bg-glow-two"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo" id="nav-logo">
+        <div class="logo-dot" aria-hidden="true"></div>
+        Civil Master Agent
+      </a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#features" id="link-features">Modules</a></li>
+          <li><a href="#pipeline" id="link-pipeline">Architecture</a></li>
+          <li><a href="#about" id="link-about">About</a></li>
+          <li><a href="#contact" id="link-contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <a href="#demo" class="btn btn-secondary" id="nav-btn-demo">Try Live Simulation</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <span class="section-tag" id="tag-hero">Next-Gen Civil Engineering</span>
+        <h1 id="hero-title">Translate Design Intent into Code-Compliant Structural Reality</h1>
+        <p id="hero-subtitle">
+          An autonomous, deterministic computation engine for structural validation and BIM optimization. Generate steel and concrete designs, run automated code compliance audits, and sync models with zero manual friction.
+        </p>
+        <div class="hero-actions">
+          <a href="#features" class="btn btn-primary" id="btn-explore">Explore Modules</a>
+          <a href="#demo" class="btn btn-secondary" id="btn-demo-scroll">View Live Demo</a>
+        </div>
+      </div>
+      
+      <!-- Interactive Terminal Mockup -->
+      <div class="demo-window" id="demo">
+        <div class="demo-header">
+          <div class="demo-dots">
+            <span class="demo-dot dot-red"></span>
+            <span class="demo-dot dot-yellow"></span>
+            <span class="demo-dot dot-green"></span>
+          </div>
+          <div class="demo-title">CIVIL_MASTER_AGENT_SHELL</div>
+          <div style="width: 42px;"></div>
+        </div>
+        <div class="demo-content">
+          <div class="demo-selector-bar">
+            <button class="demo-tab active" data-tab="rc-beam" id="tab-rc-beam">RC Beam Design</button>
+            <button class="demo-tab" data-tab="pile-cap" id="tab-pile-cap">Pile Cap Foundation</button>
+            <button class="demo-tab" data-tab="steel-joint" id="tab-steel-joint">Steel Connection</button>
+          </div>
+          <div class="demo-body">
+            <div class="terminal-logs" id="terminal-logs">
+              <!-- Logs print here dynamically -->
+            </div>
+            <div class="demo-action-area">
+              <div class="demo-inputs">
+                <span class="demo-input-badge" id="input-param-1">Span: 6.0 m</span>
+                <span class="demo-input-badge" id="input-param-2">Load: Mu = 180 kN·m</span>
+              </div>
+              <button class="demo-btn" id="run-demo-btn">Run Validation</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Pillars Section -->
+  <section id="features">
+    <div style="text-align: center; margin-bottom: 4rem;">
+      <span class="section-tag" id="tag-features">Core Capabilities</span>
+      <h2 class="section-title" id="features-title">Engineered for Accuracy & Safety</h2>
+      <p class="section-subtitle" style="margin: 0 auto;" id="features-subtitle">
+        Providing deterministic structural computations and validation across diverse element types under strict international safety standards.
+      </p>
+    </div>
+    
+    <div class="features-grid">
+      <!-- Feature 1: Reinforced Concrete -->
+      <div class="feature-card" id="card-rc">
+        <div class="feature-icon-wrapper" aria-hidden="true">🧱</div>
+        <h3>Reinforced Concrete Elements</h3>
+        <p>
+          Automates reinforcement scheduling, flexural, and shear design checks for RC structural members, including beams, columns, slabs, spandrels, transfer girders, and corbels.
+        </p>
+        <div class="feature-tags">
+          <span class="feature-tag">ACI 318-19</span>
+          <span class="feature-tag">Eurocode 2</span>
+          <span class="feature-tag">As,min Checks</span>
+          <span class="feature-tag">Shear capacity</span>
+        </div>
+      </div>
+
+      <!-- Feature 2: Foundations -->
+      <div class="feature-card" id="card-foundations">
+        <div class="feature-icon-wrapper" aria-hidden="true">🏗️</div>
+        <h3>Deep & Shallow Foundations</h3>
+        <p>
+          Calculates load distribution, truss action, and settlement bounds for isolated footings, combined footings, pile caps, pile groups, raft foundations, and drilled shafts.
+        </p>
+        <div class="feature-tags">
+          <span class="feature-tag">Bearing capacity</span>
+          <span class="feature-tag">Punching Shear</span>
+          <span class="feature-tag">Strut-and-Tie</span>
+          <span class="feature-tag">Eurocode 7</span>
+        </div>
+      </div>
+
+      <!-- Feature 3: Steel Elements -->
+      <div class="feature-card" id="card-steel">
+        <div class="feature-icon-wrapper" aria-hidden="true">⚙️</div>
+        <h3>Steel Members & Connections</h3>
+        <p>
+          Performs axial, flexural, and combined stress checks for steel columns and beams, alongside bolted base plate connection and splice joint limit-state validation.
+        </p>
+        <div class="feature-tags">
+          <span class="feature-tag">AISC 360-16</span>
+          <span class="feature-tag">Block Shear</span>
+          <span class="feature-tag">Base Plate bearing</span>
+          <span class="feature-tag">Bolt Tension</span>
+        </div>
+      </div>
+
+      <!-- Feature 4: Analytics -->
+      <div class="feature-card" id="card-analytics">
+        <div class="feature-icon-wrapper" aria-hidden="true">📊</div>
+        <h3>Section Sizing & BOQ Costs</h3>
+        <p>
+          Optimizes element cross-sections and reinforcement configurations to reduce costs and carbon footprints, while generating exact steel tonnage and concrete volume estimates.
+        </p>
+        <div class="feature-tags">
+          <span class="feature-tag">Mass Optimization</span>
+          <span class="feature-tag">Carbon footprint</span>
+          <span class="feature-tag">BOQ Reporting</span>
+          <span class="feature-tag">Cost Estimation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Pipeline Section -->
+  <section id="pipeline" class="pipeline-section">
+    <div style="text-align: center; margin-bottom: 4rem;">
+      <span class="section-tag" id="tag-pipeline">System Architecture</span>
+      <h2 class="section-title" id="pipeline-title">How Civil Master Agent Works</h2>
+      <p class="section-subtitle" style="margin: 0 auto;" id="pipeline-subtitle">
+        A seamless multi-stage validation flow that ingests architectural geometry, enforces structural sanity, executes engineering kernels, and syncs BIM updates.
+      </p>
+    </div>
+    
+    <div class="pipeline-flow">
+      <!-- Step 1 -->
+      <div class="pipeline-step" id="step-1">
+        <div class="step-num">01</div>
+        <h3>BIM Ingestion</h3>
+        <p>Ingests full building models and parses structural element coordinate schemas and geometry databases.</p>
+      </div>
+      <!-- Step 2 -->
+      <div class="pipeline-step" id="step-2">
+        <div class="step-num">02</div>
+        <h3>Spatial Audit</h3>
+        <p>Runs spatial validation checks to align load transfer lines, verify column columns orientation, and detect structural inconsistencies.</p>
+      </div>
+      <!-- Step 3 -->
+      <div class="pipeline-step" id="step-3">
+        <div class="step-num">03</div>
+        <h3>Design Kernel</h3>
+        <p>Triggers isolated concrete, steel, and foundation design engines, validating stresses and reinforcement layouts against codes.</p>
+      </div>
+      <!-- Step 4 -->
+      <div class="pipeline-step" id="step-4">
+        <div class="step-num">04</div>
+        <h3>BIM Sync</h3>
+        <p>Generates detailed PDF reports and compiles changes to update live Revit and Dynamo model layouts bidirectionally.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & About Section -->
+  <section id="about" class="contact-section">
+    <div class="contact-info">
+      <span class="section-tag" id="tag-contact">Company Info</span>
+      <h2 id="about-title">Let's Build Safely</h2>
+      <p id="about-text-1">
+        Civil Master Agent is designed to empower engineering teams and real estate developers with verified structural design automation. By separating drafting from safety verification, we prevent failures and accelerate project execution times.
+      </p>
+      <p style="margin-top: 1rem;" id="about-text-2">
+        Founded by Hayder Leith Aziz, our mission is to make structural engineering workflows completely reliable, deterministic, and optimized for carbon-neutral building futures.
+      </p>
+      
+      <ul class="info-list">
+        <li class="info-item">
+          <div class="info-icon" aria-hidden="true">👤</div>
+          <div class="info-text">
+            <strong>Founder & CEO</strong>
+            <span id="info-founder">Hayder leith aziz</span>
+          </div>
+        </li>
+        <li class="info-item">
+          <div class="info-icon" aria-hidden="true">✉️</div>
+          <div class="info-text">
+            <strong>Inquiries & Support</strong>
+            <span><a href="mailto:hayder@haydercivilmasteragent.me" id="info-email">hayder@haydercivilmasteragent.me</a></span>
+          </div>
+        </li>
+      </ul>
+    </div>
+    
+    <!-- Contact Form -->
+    <div class="contact-form-wrapper" id="contact">
+      <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem;" id="form-title">Request Enterprise Access</h3>
+      <form id="contact-form" action="#" method="POST">
+        <div class="form-group">
+          <label for="form-name">Full Name</label>
+          <input type="text" id="form-name" class="form-input" placeholder="Enter your name" required>
+        </div>
+        <div class="form-group">
+          <label for="form-email">Work Email</label>
+          <input type="email" id="form-email" class="form-input" placeholder="name@company.com" required>
+        </div>
+        <div class="form-group">
+          <label for="form-message">Tell Us About Your BIM Needs</label>
+          <textarea id="form-message" class="form-input" rows="4" placeholder="Briefly describe your structural design requirements..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;" id="btn-submit">Submit Request</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-logo">
+        Civil Master Agent
+      </div>
+      <div class="copyright" id="footer-copy">
+        &copy; 2026 Civil Master Agent. All rights reserved. | <a href="#privacy" style="text-decoration: underline; opacity: 0.8;">Privacy Policy</a> | <a href="#terms" style="text-decoration: underline; opacity: 0.8;">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
